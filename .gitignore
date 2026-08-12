@@ -1,0 +1,18 @@
+# Data files - not committed, rebuilt by the pipeline
+data/raw/
+data/interim/
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Model objects can be large
+outputs/model_objects/
+
+# OS
+.DS_Store
+anaconda_projects/
+*.db

@@ -1,0 +1,5 @@
+model,MASE,fitting,uncertainty,covariates
+Chronos (zero-shot),0.6281837020615688,none - pretrained,"yes, quantiles",none
+SARIMAX,0.6780255751193487,AIC grid search,"yes, analytic",optional
+feature model (true forecast),0.7593406493712413,one gradient boosting fit,no,yes
+seasonal naive (weekly),0.8134456920578472,none,no,none
